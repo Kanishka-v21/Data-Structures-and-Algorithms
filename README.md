@@ -9,19 +9,18 @@ A structured repository documenting my daily problem-solving practice in Data St
 
 ## 📂 Repository Structure
 Problems are categorized by core data structures and algorithmic paradigms:
-
-├── Arrays-and-Hashing/
-├── Two-Pointers/
-├── Sliding-Window/
-├── Stack-and-Queue/
-├── Binary-Search/
-├── Linked-List/
-├── Trees-and-Tries/
-├── Heaps-and-Priority-Queue/
-├── Backtracking/
-├── Graphs/
-├── Dynamic-Programming/
-└── Greedy-and-Bit-Manipulation/
+- Arrays-and-Hashing
+- Two-Pointers
+- Sliding-Window
+- Stack-and-Queue
+- Binary-Search
+- Linked-List
+- Trees-and-Tries
+- Heaps-and-Priority-Queue
+- Backtracking
+- Graphs
+- Dynamic-Programming
+- Greedy-and-Bit-Manipulation
 
 ## 📝 Solution Format
 Every solution file follows a consistent structure for quick revision:
